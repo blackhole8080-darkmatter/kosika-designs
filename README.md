@@ -44,6 +44,20 @@ The same white-line look draws mathematics in 3D (the `plot` kind):
 **Spin Kosi yourself, and see every drawing moving, in the
 [Kosika Gallery](https://blackhole8080-darkmatter.github.io/kosika-site/gallery/).**
 
+## Pages
+
+Live pages, copied on 9 December 2026 from the project's Claude artifacts.
+Each has a note in its corner saying what Kosika made and what is plain page
+code.
+
+- [`pages/examples/`](pages/examples/) — three designs turned into working
+  apps by `ui_make_app` (a study phone app, a three-page festival site, an
+  agent window), plus one design changed twice by words. Every screen was
+  drawn by Kosika Designs; the samples behind them are in `ui/samples/`.
+- [`pages/new-designs/`](pages/new-designs/) — eleven maths pieces, each from
+  one plain ask: implicit and minimal surfaces, a knot, a turned vase, a
+  complex function. Kosika maths works out the shape; Designs draws it.
+
 ## Try it
 
 Kosika Designs needs the Kosika language next to it, in one folder:
